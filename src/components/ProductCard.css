@@ -1,0 +1,19 @@
+.card{
+border:1px solid gray;
+padding:20px;
+width:200px;
+border-radius:10px;
+text-align:center;
+margin:10px;
+box-shadow:2px 2px 10px rgba(0,0,0,0.2);
+}
+
+.stock{
+color:green;
+font-weight:bold;
+}
+
+.out{
+color:red;
+font-weight:bold;
+}
